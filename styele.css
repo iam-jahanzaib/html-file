@@ -1,0 +1,43 @@
+.description {
+    color: rgb(253, 0, 0);
+}
+.technologies {
+    color: rgb(247, 0, 164);
+}
+.jahanzaib {color: brown;
+
+}
+.cssstyling {color: rgb(89, 0, 255);
+
+}
+.htmlfoundations {color: rgb(0, 83, 69);
+}
+.email {color: rgb(38, 250, 10);
+}
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: #00509b;
+    padding: 20px;
+    box-shadow: 0 6px 10px rgb(70, 69, 156);
+    z-index: 1000;
+}
+.main {
+    padding-top:150px;
+    max-width: 900px;
+    margin: 0 auto ;
+    padding-left:20px ;
+    padding-right :20px ;
+}
+footer {
+position: fixed;
+text-align-last: 0;
+left: 0;
+width: 100%;
+background-color: rgb(211, 41, 134);
+padding: 20px;
+box-shadow: 0 6px 10px rgb(234, 235, 232);
+z-index: 1000;
+} 
